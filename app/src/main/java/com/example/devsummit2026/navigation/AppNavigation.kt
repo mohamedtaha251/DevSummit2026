@@ -25,6 +25,7 @@ import com.example.devsummit2026.ui.mlkit.TextRecognitionScreen
 import com.example.devsummit2026.ui.pay.GooglePayDemoScreen
 import com.example.devsummit2026.ui.qwen.QwenChatScreen
 import com.example.devsummit2026.ui.qwenagent.QwenAgentScreen
+import com.example.devsummit2026.ui.security.DeveloperVerificationScreen
 import com.example.devsummit2026.ui.security.PlayIntegrityScreen
 import com.example.devsummit2026.ui.security.SecurityFeaturesScreen
 import com.example.devsummit2026.ui.security.SmsOtpComparisonScreen
@@ -201,6 +202,15 @@ fun AppNavigation(
         // Subcategory: SMS OTP: Old vs New Approach Screen
         composable(Screen.SmsVerification.route) {
             SmsOtpComparisonScreen(
+                onBackClick = {
+                    navController.popBackStack()
+                }
+            )
+        }
+
+        // Subcategory: Developer Verification Screen
+        composable(Screen.DeveloperVerification.route) {
+            DeveloperVerificationScreen(
                 onBackClick = {
                     navController.popBackStack()
                 }

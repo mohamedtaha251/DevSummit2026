@@ -25,6 +25,7 @@ sealed class Screen(val route: String) {
     data object SecurityFeatures : Screen("security_features")
     data object PlayIntegrity : Screen("play_integrity")
     data object SmsVerification : Screen("sms_verification")
+    data object DeveloperVerification : Screen("developer_verification")
 
     // Modern Privacy & Location
     data object OneTimeLocation : Screen("one_time_location")

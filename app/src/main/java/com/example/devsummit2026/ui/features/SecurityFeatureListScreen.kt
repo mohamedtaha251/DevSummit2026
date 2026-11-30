@@ -23,6 +23,7 @@ import androidx.compose.material.icons.filled.Payment
 import androidx.compose.material.icons.filled.Security
 import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.filled.Sms
+import androidx.compose.material.icons.filled.VerifiedUser
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -99,6 +100,14 @@ val defaultSecurityFeatureItems = listOf(
         description = "Test mode in-app checkout demonstrating secure payment tokenization without exposing sensitive card PAN.",
         route = Screen.GooglePayDemo.route,
         icon = Icons.Default.Payment
+    ),
+    SecurityFeatureItem(
+        id = "developer_verification",
+        title = "Developer Verification",
+        badge = "Signing & ID",
+        description = "Inspect live signing SHA-256 fingerprint, compare publishing paths, and simulate Developer ID Status API.",
+        route = Screen.DeveloperVerification.route,
+        icon = Icons.Default.VerifiedUser
     )
 )
 
