@@ -17,6 +17,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.GridOn
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material3.Card
@@ -71,6 +72,14 @@ val defaultComposeConceptItems = listOf(
         description = "Side-by-side comparison of blocking Dispatchers.Main vs smooth Dispatchers.Default using androidx.tracing and Perfetto.",
         route = Screen.TracingBenchmark.route,
         icon = Icons.Default.Speed
+    ),
+    ComposeConceptItem(
+        id = "graphics_all_in_one",
+        title = "Graphics Chat & Feed",
+        concept = "Blur • Morph • Glass",
+        description = "Scrollable feed with blurred top bar, glass jump-to-recent button, and circle-to-star morphing voice record button.",
+        route = Screen.GraphicsAllInOne.route,
+        icon = Icons.Default.AutoAwesome
     )
 )
 

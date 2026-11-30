@@ -15,6 +15,7 @@ import com.example.devsummit2026.ui.features.ComposeFeatureListScreen
 import com.example.devsummit2026.ui.features.FeatureListScreen
 import com.example.devsummit2026.ui.features.SecurityFeatureListScreen
 import com.example.devsummit2026.ui.framepacing.FramePacingComparisonScreen
+import com.example.devsummit2026.ui.graphics.GraphicsAllInOneScreen
 import com.example.devsummit2026.ui.home.HomeScreen
 import com.example.devsummit2026.ui.litert.ImageClassificationScreen
 import com.example.devsummit2026.ui.litert.LiteRtScreen
@@ -84,6 +85,15 @@ fun AppNavigation(
         // Compose Screen: UI Frame Pacing & JankStats
         composable(Screen.FramePacing.route) {
             FramePacingComparisonScreen(
+                onBackClick = {
+                    navController.popBackStack()
+                }
+            )
+        }
+
+        // Compose Graphics Lab (All-in-One)
+        composable(Screen.GraphicsAllInOne.route) {
+            GraphicsAllInOneScreen(
                 onBackClick = {
                     navController.popBackStack()
                 }
