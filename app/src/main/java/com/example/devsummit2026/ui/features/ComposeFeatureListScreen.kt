@@ -80,6 +80,14 @@ val defaultComposeConceptItems = listOf(
         description = "Scrollable feed with blurred top bar, glass jump-to-recent button, and circle-to-star morphing voice record button.",
         route = Screen.GraphicsAllInOne.route,
         icon = Icons.Default.AutoAwesome
+    ),
+    ComposeConceptItem(
+        id = "derived_vs_computed_state",
+        title = "Derived vs Computed State",
+        concept = "derivedStateOf vs remember(keys)",
+        description = "Side-by-side demo: live order total with remember(qty, price) vs scroll-to-top threshold with derivedStateOf.",
+        route = Screen.DerivedVsComputedState.route,
+        icon = Icons.Default.AutoAwesome
     )
 )
 

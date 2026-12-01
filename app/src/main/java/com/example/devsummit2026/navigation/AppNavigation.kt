@@ -29,6 +29,7 @@ import com.example.devsummit2026.ui.security.DeveloperVerificationScreen
 import com.example.devsummit2026.ui.security.PlayIntegrityScreen
 import com.example.devsummit2026.ui.security.SecurityFeaturesScreen
 import com.example.devsummit2026.ui.security.SmsOtpComparisonScreen
+import com.example.devsummit2026.ui.state.DerivedVsComputedStateScreen
 import com.example.devsummit2026.ui.tracing.TracingBenchmarkScreen
 
 @Composable
@@ -95,6 +96,15 @@ fun AppNavigation(
         // Compose Graphics Lab (All-in-One)
         composable(Screen.GraphicsAllInOne.route) {
             GraphicsAllInOneScreen(
+                onBackClick = {
+                    navController.popBackStack()
+                }
+            )
+        }
+
+        // Compose State: Derived vs Computed State
+        composable(Screen.DerivedVsComputedState.route) {
+            DerivedVsComputedStateScreen(
                 onBackClick = {
                     navController.popBackStack()
                 }

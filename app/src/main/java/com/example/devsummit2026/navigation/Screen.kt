@@ -20,6 +20,7 @@ sealed class Screen(val route: String) {
     data object AdaptiveMediaQuery : Screen("adaptive_media_query")
     data object FramePacing : Screen("frame_pacing_jank_stats")
     data object GraphicsAllInOne : Screen("graphics_all_in_one")
+    data object DerivedVsComputedState : Screen("derived_vs_computed_state")
 
     // Security Screen
     data object SecurityFeatures : Screen("security_features")
